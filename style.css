@@ -1,0 +1,148 @@
+body {
+     /* General body styles */
+        font-family: Arial, sans-serif;
+        background-color: #403a5c;
+        margin: 200px;
+        padding: 20px;
+        border: navy;
+        border-radius: 20%;
+        text-align: center
+}
+  h6 {
+      margin-bottom: 5px;
+      margin-top: 5px;
+      padding: 0;
+      color: rgb(128, 137, 145);
+      font-size: 10px;
+  }
+    .profile-card {
+    /* Styles for the profile card */
+        background-color: #231e39;
+        border: 1px solid #231e39;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+        border-radius: 8px;
+        padding: 0;
+        max-width: 300px;
+        text-align: center;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: rgb(128, 137, 145);
+        box-sizing: border-box; 
+    }
+    .profile-card .New {
+        color: #231e39;
+        background-color: #c58e06;
+        border-radius: 3px;
+        font-size: 14px;
+        font-weight: bold;
+        padding: 3px 7px;
+        position: absolute;
+        top: 30px;
+        left: 30px;
+    }
+    .profile-pic {
+        /* Styles for the profile picture */
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 50%;
+        margin-top: 20px;
+    }
+    .profile-card .info {
+        /* Styles for the profile information */
+        margin-top: 12px;
+        color: rgb(128, 137, 145);
+        padding-bottom: 0;
+
+    }
+    .profile-card .info h2 {
+        /* Styles for the profile name */
+        margin-bottom: 0px;
+        padding-bottom: 0;
+        color: rgb(128, 137, 145);
+        font-size: 20px;
+    }
+    .profile-card .geo-location {
+        /* Styles for the profile description */
+        padding-top: 10px;
+        margin-top: 0;
+        color: rgb(212, 218, 223);
+        font-size: x-small;
+    }
+    .profile-card .bio {
+        /* Styles for the bio section */
+        margin: 20px 0;
+        margin-bottom: 0;
+        padding: 20px;
+        color: rgb(207, 206, 206);
+        text-align: center;
+        background-color: #2d2747;
+        border-bottom-left-radius: 8px;
+        border-bottom-right-radius: 8px;
+    }
+    .profile-card .bio p {
+        margin: 0;
+        color: rgb(207, 206, 206);
+        font-size: small;
+    }
+    .skills {
+        background-color: #1f1a36;
+        text-align: left;
+        padding: 7px 10px 5px 10px;
+        margin-top: 10px;
+    }
+
+    .skills ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .skills ul li {
+        border: 1px solid #2d2747;
+        border-radius: 2px;
+        display: inline-block;
+        font-size: 12px;
+        margin: 0 7px 7px 0;
+        padding: 7px;
+    }
+
+    button.contact-btn {
+        background-color: #c58e06;
+        border: #c58e06;
+        border-radius: 4px;
+        color: #231e39;
+        cursor: pointer;
+        font-size: 14px;
+        padding: 8px 12px;
+        transition: background-color 0.3s;
+        margin: 12px 0;
+        margin-left: 3px;
+    }
+    button.contact-btn:hover {
+        background-color: #9ba87b;
+        border: 1px solid #c58e06;
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+    button.follow-btn {
+        background-color: #9ba87b;
+        border: 1px solid #c58e06;
+        border-radius: 4px;
+        color: #231e39;
+        cursor: pointer;
+        font-size: 14px;
+        padding: 8px 12px;
+        transition: background-color 0.3s;
+        margin: 12px 0;
+        margin-right: 3px;
+    }
+    button.follow-btn:hover {
+        background-color: #c58e06;
+        transform: scale(1.05);
+        cursor: pointer;
+
+    }
